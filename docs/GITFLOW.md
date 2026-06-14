@@ -117,3 +117,12 @@ fix(inventario): corregir validación de precio negativo
 test(ventas): añadir test para detalle inmutable
 docs: actualizar README con guía de ramas
 ```
+
+---
+
+## Changelog v1.0.0
+
+- feat: módulo de inventario con Producto e InventarioService
+- feat: módulo de ventas con desglose IGV 18%
+- feat: VentaService integrado con stock
+- test: suite JUnit 5 para módulo de ventas
