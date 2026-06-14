@@ -24,7 +24,7 @@ public class Producto {
     public void setNombre(String nombre) { this.nombre = Objects.requireNonNull(nombre); }
 
     public void setPrecio(double precio) {
-        if (precio < 0) throw new IllegalArgumentException("El precio no puede ser negativo.");
+        if (precio < 0) throw new IllegalArgumentException("Precio inválido: " + precio + ". Debe ser >= 0.");
         this.precio = precio;
     }
 
